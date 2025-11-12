@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffd700;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 20px auto;
+  padding: 10px;
+  background: grey;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+button {
+  hover {
+    cursor: pointer;
+    background-color: #555;
+    color: #fff;
+  }
+}
+.card {
+  border: 1px solid #000000;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.counter button,
+.form button {
+  margin-right: 5px;
+  padding: 5px 10px;
+}
+
+.form input {
+  margin-left: 5px;
+  padding: 5px;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
